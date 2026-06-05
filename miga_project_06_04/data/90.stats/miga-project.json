@@ -1,0 +1,11 @@
+{
+  "created": "2026-06-04 20:14:24 -0400",
+  "stats": {
+  },
+  "files": {
+    "taxonomy_index": "miga-project.taxonomy.json",
+    "metadata_index": "miga-project.metadata.db"
+  },
+  "updated": "2026-06-04 20:14:24 -0400",
+  "started": "2026-06-04 20:14:22 -0400"
+}

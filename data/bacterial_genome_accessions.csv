@@ -1,0 +1,43 @@
+family,genus_species,assembly_id,accession,notes
+Bruguierivoracaceae,Sodalis praecpativus HS1,ASM51742v1,GCF_000517425.1,"ncbi keeps trying to link spalangiae to HS1, ensure correct genome at download"
+Bruguierivoracaceae,Sodalis praecpativus spalangiae,ASM3964627v1,GCF_039646275.1,
+Bruguierivoracaceae,Sodalis ligni 159R,ASM434674v1,GCF_004346745.1,
+Bruguierivoracaceae,Sodalis ligni dw23,ASM1686552v2,GCF_016865525.2,
+Bruguierivoracaceae,Sodalis sp RH15,ASM4732425v1,GCF_047324255.1,
+Bruguierivoracaceae,Sodalis sp. C49,ASM4635291v1,GCF_046352915.1,
+Bruguierivoracaceae,Sodalis sp. RH22,ASM4732416v1,GCF_047324165.1,
+Bruguierivoracaceae,Sodalis sp dw_96,ASM1844957v1,GCF_018449575.1,
+Bruguierivoracaceae,Bruguierivorax albus,ASM521745v1,GCF_005217455.1,"NCBI has assigned this to alphaproteobacteria, but I have no diea why"
+Budviciaceae,Budvicia diplopodorum,ASM980092v1,GCF_009800925.1,basal clade
+Budviciaceae,Pragia fontium,58635_F02,GCF_900638655.1,basal clade
+Enterobacteriaceae,Enterobacter cloacae,ASM1904710v1,GCF_019047105.1,
+Enterobacteriaceae,Enterobacter asburiae,ASM703580v1,GCF_007035805.1,
+Enterobacteriaceae,Enterobacter soli,ASM22467v1,GCF_000224675.1,
+Enterobacteriaceae,Leclercia pneumoniae,ASM1734891v1,GCF_017348915.1,
+Enterobacteriaceae,Klebsiella pneumoniae,ASM24018v2,GCF_000240185.1,
+Enterobacteriaceae,Shigella boydii,ASM229048v1,GCF_002290485.1,
+Enterobacteriaceae,Escherichia coli,ASM584v2,GCF_000005845.2,
+Erwiniaceae,Erwinia tasmaniensis,ASM2618v1,GCF_000026185.1,
+Erwiniaceae,Pantoea vagans,ASM479241v1,GCF_004792415.1,
+Morganellaceae,Arsenophonus nasoniae,ASM476852v1,GCF_004768525.1,FIN genome
+Morganellaceae,Morganella morganii,ASM1924377v1,GCF_019243775.1,
+Morganellaceae,Photorhabdus laumondii,ASM19615v1,GCF_000196155.1,
+Morganellaceae,Ca. Arsenophonus phytopathogenicus,ASM4729132v1,GCA_047291325.1,
+Morganellaceae,Arsenophonus nasoniae,ASM4539952v1,GCF_045399525.1,aEadl
+Morganellaceae,Moellerella wisconsensis,ASM2259239v1,GCF_022592395.1,
+Morganellaceae,Arsenophonus apicola,ASM2990640v1,GCF_029906405.1,
+Morganellaceae,Morganella psychrotolerans,ASM3952365v1,GCF_039523655.1,
+Morganellaceae,Providencia alcalifaciens,ASM239350v1,GCF_002393505.1,
+Morganellaceae,Xenorhabdus indica,ASM1446723v1,GCF_014467235.1,
+Pectobacteriaceae,Acerinhabitans arboris,ASM1013153v1,GCF_010131535.1,
+Pectobacteriaceae,Biostraticola tofi,ASM434319v1,GCF_004343195.1,
+Pectobacteriaceae,Lonsdelea quercina,ASM326983v1,GCF_003269835.1,
+Pectobacteriaceae,Dickeya fangzhogdai,ASM281248v1,GCF_002812485.1,
+Pectobacteriaceae,Pectobaterium wasabiae,ASM174218v1,GCF_001742185.1,
+Pectobacteriaceae,Brenneria goodwinii,ASM229144v1,GCF_002291445.1,
+TBD,Ca. Riesia pediculicola,ASM9306v1,GCF_000093065.1,taxon placement of interest
+TBD,Ca. Puchtella sp.,ASM207508v1,GCF_002075085.1,taxon placement of interest
+Yersiniaceae,Serratia marcens,ASM351616v1,GCF_003516165.1,
+Yersiniaceae,Rahnella victoriana,ASM2127628v1,GCF_021276285.1,
+outgroup,Hamophilus influenzae,ASM93157v1,GCF_000931575.1,out group
+outgroup,Pasturella multocida,ASM207325v2,GCF_002073255.2,out group

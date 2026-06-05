@@ -1,0 +1,23 @@
+{
+  "created": "2026-06-04 20:10:16 -0400",
+  "stats": {
+    "predicted_proteins": 5457,
+    "average_length": [
+      323.53490929081914,
+      "aa"
+    ],
+    "coding_density": [
+      85.44994402651879,
+      "%"
+    ],
+    "codon_table": "11"
+  },
+  "files": {
+    "proteins": "GCF_047324255_1.faa.gz",
+    "genes": "GCF_047324255_1.fna.gz",
+    "gff3": "GCF_047324255_1.gff3.gz"
+  },
+  "updated": "2026-06-04 20:11:33 -0400",
+  "started": "2026-06-04 20:09:54 -0400",
+  "clean": true
+}

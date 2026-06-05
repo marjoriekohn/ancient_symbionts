@@ -1,0 +1,15 @@
+! Collection: dupont_2012 
+! Essential genes found: 103/111.
+! Completeness: 92.8%.
+! Contamination: 0.9%.
+! Multiple copies: 
+!   2 TIGR00436: era: GTP-binding protein Era.
+! Missing genes: 
+!   Ribosomal_S11: Ribosomal protein S11.
+!   TIGR00029: S20: ribosomal protein S20.
+!   TIGR00389: glyS_dimeric: glycine--tRNA ligase.
+!   TIGR00408: proS_fam_I: proline--tRNA ligase.
+!   TIGR00471: pheT_arch: phenylalanine--tRNA ligase, beta subunit.
+!   TIGR00775: NhaD: Na+/H+ antiporter, NhaD family.
+!   TIGR01030: rpmH_bact: ribosomal protein L34.
+!   TIGR02387: rpoC1_cyan: DNA-directed RNA polymerase, gamma subunit.

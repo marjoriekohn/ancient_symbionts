@@ -1,0 +1,14 @@
+! Collection: dupont_2012 
+! Essential genes found: 105/111.
+! Completeness: 94.6%.
+! Contamination: 1.8%.
+! Multiple copies: 
+!   2 Methyltransf_5: MraW methylase family.
+!   2 TIGR00436: era: GTP-binding protein Era.
+! Missing genes: 
+!   TIGR00064: ftsY: signal recognition particle-docking protein FtsY.
+!   TIGR00389: glyS_dimeric: glycine--tRNA ligase.
+!   TIGR00408: proS_fam_I: proline--tRNA ligase.
+!   TIGR00471: pheT_arch: phenylalanine--tRNA ligase, beta subunit.
+!   TIGR00775: NhaD: Na+/H+ antiporter, NhaD family.
+!   TIGR02387: rpoC1_cyan: DNA-directed RNA polymerase, gamma subunit.

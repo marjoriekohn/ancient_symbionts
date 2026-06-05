@@ -1,0 +1,20 @@
+{
+  "created": "2026-06-04 20:14:36 -0400",
+  "stats": {
+  },
+  "files": {
+    "report": "miga-project.pdf",
+    "class_table": "miga-project.class.tsv",
+    "class_tree": "miga-project.class.nwk",
+    "classif": "miga-project.classif",
+    "medoids": "miga-project.medoids",
+    "aai_dist_rds": "miga-project.dist.rds",
+    "aai_tree": "miga-project.aai.nwk",
+    "proposal": "miga-project.proposed-clades",
+    "clades_ani95": "miga-project.ani95-clades",
+    "clades_gsp": "miga-project.gsp-clades",
+    "medoids_gsp": "miga-project.gsp-medoids"
+  },
+  "updated": "2026-06-04 20:14:36 -0400",
+  "started": "2026-06-04 20:14:33 -0400"
+}

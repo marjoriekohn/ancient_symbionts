@@ -1,0 +1,21 @@
+! Collection: dupont_2012 
+! Essential genes found: 97/111.
+! Completeness: 87.4%.
+! Contamination: 0.9%.
+! Multiple copies: 
+!   2 TIGR01391: dnaG: DNA primase.
+! Missing genes: 
+!   TIGR00092: TIGR00092: GTP-binding protein YchF.
+!   TIGR00115: tig: trigger factor.
+!   TIGR00344: alaS: alanine--tRNA ligase.
+!   TIGR00362: DnaA: chromosomal replication initiator protein DnaA.
+!   TIGR00389: glyS_dimeric: glycine--tRNA ligase.
+!   TIGR00408: proS_fam_I: proline--tRNA ligase.
+!   TIGR00436: era: GTP-binding protein Era.
+!   TIGR00471: pheT_arch: phenylalanine--tRNA ligase, beta subunit.
+!   TIGR00496: frr: ribosome recycling factor.
+!   TIGR00631: uvrb: excinuclease ABC subunit B.
+!   TIGR00775: NhaD: Na+/H+ antiporter, NhaD family.
+!   TIGR00959: ffh: signal recognition particle protein.
+!   TIGR02387: rpoC1_cyan: DNA-directed RNA polymerase, gamma subunit.
+!   TIGR03594: GTPase_EngA: ribosome-associated GTPase EngA.

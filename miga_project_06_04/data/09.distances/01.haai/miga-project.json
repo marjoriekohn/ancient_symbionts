@@ -1,0 +1,12 @@
+{
+  "created": "2026-06-04 20:14:26 -0400",
+  "stats": {
+  },
+  "files": {
+    "rds": "miga-project.rds",
+    "matrix": "miga-project.txt",
+    "log": "miga-project.log"
+  },
+  "updated": "2026-06-04 20:14:26 -0400",
+  "started": "2026-06-04 20:14:25 -0400"
+}

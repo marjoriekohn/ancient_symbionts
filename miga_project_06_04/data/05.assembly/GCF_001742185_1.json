@@ -1,0 +1,39 @@
+{
+  "created": "2026-06-04 20:06:25 -0400",
+  "stats": {
+    "contigs": 1,
+    "n50": [
+      5043228,
+      "bp"
+    ],
+    "total_length": [
+      5043228,
+      "bp"
+    ],
+    "longest_sequence": [
+      5043228,
+      "bp"
+    ],
+    "g_c_content": [
+      50.55331624903732,
+      "%"
+    ],
+    "x_content": [
+      0.0,
+      "%"
+    ],
+    "g_c_skew": [
+      0.602035128979231,
+      "%"
+    ],
+    "a_t_skew": [
+      -0.04206585451630483,
+      "%"
+    ]
+  },
+  "files": {
+    "largecontigs": "GCF_001742185_1.LargeContigs.fna"
+  },
+  "updated": "2026-06-04 20:11:32 -0400",
+  "clean": true
+}

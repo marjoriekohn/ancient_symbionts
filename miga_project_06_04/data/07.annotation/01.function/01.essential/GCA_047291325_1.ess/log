@@ -1,0 +1,47 @@
+! Collection: dupont_2012 
+! Essential genes found: 72/111.
+! Completeness: 64.9%.
+! Contamination: 2.7%.
+! Multiple copies: 
+!   3 TIGR00396: leuS_bact: leucine--tRNA ligase.
+!   2 TIGR00436: era: GTP-binding protein Era.
+! Missing genes: 
+!   Ribosomal_L23: Ribosomal protein L23.
+!   Ribosomal_L5: Ribosomal protein L5.
+!   Ribosomal_L3: Ribosomal protein L3.
+!   Ribosomal_L6: Ribosomal protein L6.
+!   Ribosomal_S17: Ribosomal protein S17.
+!   Ribosomal_S8: Ribosomal protein S8.
+!   Ribosomal_S11: Ribosomal protein S11.
+!   Ribosomal_S13: Ribosomal protein S13/S18.
+!   Ribosomal_L10: Ribosomal protein L10.
+!   Ribosomal_L4: Ribosomal protein L4/L1 family.
+!   TIGR00012: L29: ribosomal protein L29.
+!   TIGR00059: L17: ribosomal protein L17.
+!   TIGR00060: L18_bact: ribosomal protein L18.
+!   TIGR00389: glyS_dimeric: glycine--tRNA ligase.
+!   TIGR00408: proS_fam_I: proline--tRNA ligase.
+!   TIGR00460: fmt: methionyl-tRNA formyltransferase.
+!   TIGR00471: pheT_arch: phenylalanine--tRNA ligase, beta subunit.
+!   TIGR00775: NhaD: Na+/H+ antiporter, NhaD family.
+!   TIGR00855: L12: ribosomal protein L7/L12.
+!   TIGR00922: nusG: transcription termination/antitermination factor NusG.
+!   TIGR00964: secE_bact: preprotein translocase, SecE subunit.
+!   TIGR00967: 3a0501s007: preprotein translocase, SecY subunit.
+!   TIGR01009: rpsC_bact: ribosomal protein S3.
+!   TIGR01017: rpsD_bact: ribosomal protein S4.
+!   TIGR01021: rpsE_bact: ribosomal protein S5.
+!   TIGR01044: rplV_bact: ribosomal protein L22.
+!   TIGR01049: rpsJ_bact: ribosomal protein S10.
+!   TIGR01050: rpsS_bact: ribosomal protein S19.
+!   TIGR01067: rplN_bact: ribosomal protein L14.
+!   TIGR01071: rplO_bact: ribosomal protein L15.
+!   TIGR01079: rplX_bact: ribosomal protein L24.
+!   TIGR01164: rplP_bact: ribosomal protein L16.
+!   TIGR01169: rplA_bact: ribosomal protein L1.
+!   TIGR01171: rplB_bact: ribosomal protein L2.
+!   TIGR01632: L11_bact: ribosomal protein L11.
+!   TIGR02013: rpoB: DNA-directed RNA polymerase, beta subunit.
+!   TIGR02027: rpoA: DNA-directed RNA polymerase, alpha subunit.
+!   TIGR02386: rpoC_TIGR: DNA-directed RNA polymerase, beta' subunit.
+!   TIGR02387: rpoC1_cyan: DNA-directed RNA polymerase, gamma subunit.

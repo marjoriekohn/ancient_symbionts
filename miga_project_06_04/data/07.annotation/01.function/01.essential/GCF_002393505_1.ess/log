@@ -1,0 +1,14 @@
+! Collection: dupont_2012 
+! Essential genes found: 106/111.
+! Completeness: 95.5%.
+! Contamination: 2.7%.
+! Multiple copies: 
+!   2 Methyltransf_5: MraW methylase family.
+!   2 TIGR00168: infC: translation initiation factor IF-3.
+!   2 TIGR00436: era: GTP-binding protein Era.
+! Missing genes: 
+!   TIGR00389: glyS_dimeric: glycine--tRNA ligase.
+!   TIGR00408: proS_fam_I: proline--tRNA ligase.
+!   TIGR00471: pheT_arch: phenylalanine--tRNA ligase, beta subunit.
+!   TIGR00775: NhaD: Na+/H+ antiporter, NhaD family.
+!   TIGR02387: rpoC1_cyan: DNA-directed RNA polymerase, gamma subunit.

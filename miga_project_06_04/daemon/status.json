@@ -1,0 +1,15 @@
+{
+  "jobs_running": [
+    {
+      "ds": null,
+      "ds_name": "miga-project",
+      "job": "maintenance",
+      "task_name": "miga_proje:maintenance:miga-project",
+      "cmd": "PROJECT=/home/ubuntu/miga-data/miga_project_06_04 RUNTYPE=bash CORES=1 MIGA=/var/lib/gems/2.7.0/gems/miga-base-1.2.3.0 /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0/bin/miga run -r '/var/lib/gems/2.7.0/gems/miga-base-1.2.3.0/scripts/maintenance.bash' -l '/home/ubuntu/miga-data/miga_project_06_04/daemon/maintenance/miga-project.log' -e",
+      "pid": 29471
+    }
+  ],
+  "jobs_to_run": [
+
+  ]
+}

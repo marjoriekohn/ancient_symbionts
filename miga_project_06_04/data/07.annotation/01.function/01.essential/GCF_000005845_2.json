@@ -1,0 +1,22 @@
+{
+  "created": "2026-06-04 20:12:52 -0400",
+  "stats": {
+    "completeness": [
+      95.5,
+      "%"
+    ],
+    "contamination": [
+      0.9,
+      "%"
+    ],
+    "quality": 91.0
+  },
+  "files": {
+    "ess_genes": "GCF_000005845_2.ess.faa",
+    "collection": "GCF_000005845_2.ess",
+    "report": "GCF_000005845_2.ess/log",
+    "fastaai_index_2": "GCF_000005845_2.faix"
+  },
+  "updated": "2026-06-04 20:13:30 -0400",
+  "started": "2026-06-04 20:12:34 -0400"
+}

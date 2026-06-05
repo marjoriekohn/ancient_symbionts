@@ -1,0 +1,16 @@
+{
+  "created": "2026-06-04 20:08:12 -0400",
+  "stats": {
+    "ssu": 7,
+    "complete_ssu": 7,
+    "max_length": 1540
+  },
+  "files": {
+    "longest_ssu_gene": "GCF_016865525_2.ssu.fa",
+    "gff": "GCF_016865525_2.ssu.gff.gz",
+    "all_ssu_genes": "GCF_016865525_2.ssu.all.fa.gz"
+  },
+  "updated": "2026-06-04 20:08:38 -0400",
+  "started": "2026-06-04 20:08:09 -0400",
+  "clean": true
+}

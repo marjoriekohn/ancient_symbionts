@@ -1,0 +1,182 @@
+
+######[ project_stats ]######
+# Date: 2026-06-04 20:14:22 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+#------------
+# Doctor
+[2026-06-04 20:14:22 -0400] Loading project: /home/ubuntu/miga-data/miga_project_06_04
+[2026-06-04 20:14:22 -0400] Updating metadata status
+[2026-06-04 20:14:22 -0400] Datasets: 2.4% (1/42)     [2026-06-04 20:14:22 -0400] Datasets: 4.8% (2/42)              [2026-06-04 20:14:22 -0400] Datasets: 7.1% (3/42)              [2026-06-04 20:14:22 -0400] Datasets: 9.5% (4/42)              [2026-06-04 20:14:22 -0400] Datasets: 11.9% (5/42)              [2026-06-04 20:14:22 -0400] Datasets: 14.3% (6/42)              [2026-06-04 20:14:22 -0400] Datasets: 16.7% (7/42)              [2026-06-04 20:14:22 -0400] Datasets: 19.0% (8/42)              [2026-06-04 20:14:22 -0400] Datasets: 21.4% (9/42)              [2026-06-04 20:14:22 -0400] Datasets: 23.8% (10/42)              [2026-06-04 20:14:22 -0400] Datasets: 26.2% (11/42)              [2026-06-04 20:14:22 -0400] Datasets: 28.6% (12/42)              [2026-06-04 20:14:22 -0400] Datasets: 31.0% (13/42)              [2026-06-04 20:14:22 -0400] Datasets: 33.3% (14/42)              [2026-06-04 20:14:22 -0400] Datasets: 35.7% (15/42)              [2026-06-04 20:14:22 -0400] Datasets: 38.1% (16/42)              [2026-06-04 20:14:22 -0400] Datasets: 40.5% (17/42)              [2026-06-04 20:14:22 -0400] Datasets: 42.9% (18/42)              [2026-06-04 20:14:22 -0400] Datasets: 45.2% (19/42)              [2026-06-04 20:14:22 -0400] Datasets: 47.6% (20/42)              [2026-06-04 20:14:22 -0400] Datasets: 50.0% (21/42)              [2026-06-04 20:14:22 -0400] Datasets: 52.4% (22/42)              [2026-06-04 20:14:22 -0400] Datasets: 54.8% (23/42)              [2026-06-04 20:14:22 -0400] Datasets: 57.1% (24/42)              [2026-06-04 20:14:22 -0400] Datasets: 59.5% (25/42)              [2026-06-04 20:14:22 -0400] Datasets: 61.9% (26/42)              [2026-06-04 20:14:22 -0400] Datasets: 64.3% (27/42)              [2026-06-04 20:14:22 -0400] Datasets: 66.7% (28/42)              [2026-06-04 20:14:22 -0400] Datasets: 69.0% (29/42)              [2026-06-04 20:14:22 -0400] Datasets: 71.4% (30/42)              [2026-06-04 20:14:22 -0400] Datasets: 73.8% (31/42)              [2026-06-04 20:14:22 -0400] Datasets: 76.2% (32/42)              [2026-06-04 20:14:22 -0400] Datasets: 78.6% (33/42)              [2026-06-04 20:14:22 -0400] Datasets: 81.0% (34/42)              [2026-06-04 20:14:22 -0400] Datasets: 83.3% (35/42)              [2026-06-04 20:14:22 -0400] Datasets: 85.7% (36/42)              [2026-06-04 20:14:22 -0400] Datasets: 88.1% (37/42)              [2026-06-04 20:14:22 -0400] Datasets: 90.5% (38/42)              [2026-06-04 20:14:22 -0400] Datasets: 92.9% (39/42)              [2026-06-04 20:14:22 -0400] Datasets: 95.2% (40/42)              [2026-06-04 20:14:22 -0400] Datasets: 97.6% (41/42)              [2026-06-04 20:14:22 -0400] Datasets: 100.0% (42/42)              
+[2026-06-04 20:14:22 -0400] Checking integrity of databases
+[2026-06-04 20:14:22 -0400] Datasets: 2.4% (1/42)     [2026-06-04 20:14:22 -0400] Datasets: 4.8% (2/42) 1s left    [2026-06-04 20:14:22 -0400] Datasets: 7.1% (3/42) 1s left    [2026-06-04 20:14:22 -0400] Datasets: 9.5% (4/42)              [2026-06-04 20:14:22 -0400] Datasets: 11.9% (5/42)              [2026-06-04 20:14:22 -0400] Datasets: 14.3% (6/42)              [2026-06-04 20:14:22 -0400] Datasets: 16.7% (7/42)              [2026-06-04 20:14:22 -0400] Datasets: 19.0% (8/42)              [2026-06-04 20:14:22 -0400] Datasets: 21.4% (9/42)              [2026-06-04 20:14:22 -0400] Datasets: 23.8% (10/42)              [2026-06-04 20:14:22 -0400] Datasets: 26.2% (11/42)              [2026-06-04 20:14:22 -0400] Datasets: 28.6% (12/42)              [2026-06-04 20:14:22 -0400] Datasets: 31.0% (13/42)              [2026-06-04 20:14:22 -0400] Datasets: 33.3% (14/42)              [2026-06-04 20:14:22 -0400] Datasets: 35.7% (15/42)              [2026-06-04 20:14:22 -0400] Datasets: 38.1% (16/42)              [2026-06-04 20:14:22 -0400] Datasets: 40.5% (17/42)              [2026-06-04 20:14:22 -0400] Datasets: 42.9% (18/42)              [2026-06-04 20:14:22 -0400] Datasets: 45.2% (19/42)              [2026-06-04 20:14:22 -0400] Datasets: 47.6% (20/42)              [2026-06-04 20:14:22 -0400] Datasets: 50.0% (21/42)              [2026-06-04 20:14:22 -0400] Datasets: 52.4% (22/42)              [2026-06-04 20:14:22 -0400] Datasets: 54.8% (23/42)              [2026-06-04 20:14:22 -0400] Datasets: 57.1% (24/42)              [2026-06-04 20:14:22 -0400] Datasets: 59.5% (25/42)              [2026-06-04 20:14:22 -0400] Datasets: 61.9% (26/42)              [2026-06-04 20:14:22 -0400] Datasets: 64.3% (27/42)              [2026-06-04 20:14:22 -0400] Datasets: 66.7% (28/42)              [2026-06-04 20:14:22 -0400] Datasets: 69.0% (29/42)              [2026-06-04 20:14:22 -0400] Datasets: 71.4% (30/42)              [2026-06-04 20:14:22 -0400] Datasets: 73.8% (31/42)              [2026-06-04 20:14:22 -0400] Datasets: 76.2% (32/42)              [2026-06-04 20:14:22 -0400] Datasets: 78.6% (33/42)              [2026-06-04 20:14:22 -0400] Datasets: 81.0% (34/42)              [2026-06-04 20:14:22 -0400] Datasets: 83.3% (35/42)              [2026-06-04 20:14:22 -0400] Datasets: 85.7% (36/42)              [2026-06-04 20:14:22 -0400] Datasets: 88.1% (37/42)              [2026-06-04 20:14:22 -0400] Datasets: 90.5% (38/42)              [2026-06-04 20:14:22 -0400] Datasets: 92.9% (39/42)              [2026-06-04 20:14:22 -0400] Datasets: 95.2% (40/42)              [2026-06-04 20:14:22 -0400] Datasets: 97.6% (41/42)              [2026-06-04 20:14:22 -0400] Datasets: 100.0% (42/42)              
+[2026-06-04 20:14:22 -0400] Checking if reference distances are bidirectional
+[2026-06-04 20:14:23 -0400] Reading: 2.4% (1/42)     [2026-06-04 20:14:23 -0400] Reading: 4.8% (2/42) 1s left    [2026-06-04 20:14:23 -0400] Reading: 7.1% (3/42) 1s left    [2026-06-04 20:14:23 -0400] Reading: 9.5% (4/42) 1s left    [2026-06-04 20:14:23 -0400] Reading: 11.9% (5/42) 1s left    [2026-06-04 20:14:23 -0400] Reading: 14.3% (6/42)              [2026-06-04 20:14:23 -0400] Reading: 16.7% (7/42)              [2026-06-04 20:14:23 -0400] Reading: 19.0% (8/42)              [2026-06-04 20:14:23 -0400] Reading: 21.4% (9/42)              [2026-06-04 20:14:23 -0400] Reading: 23.8% (10/42)              [2026-06-04 20:14:23 -0400] Reading: 26.2% (11/42)              [2026-06-04 20:14:23 -0400] Reading: 28.6% (12/42)              [2026-06-04 20:14:23 -0400] Reading: 31.0% (13/42)              [2026-06-04 20:14:23 -0400] Reading: 33.3% (14/42)              [2026-06-04 20:14:23 -0400] Reading: 35.7% (15/42)              [2026-06-04 20:14:23 -0400] Reading: 38.1% (16/42)              [2026-06-04 20:14:23 -0400] Reading: 40.5% (17/42)              [2026-06-04 20:14:23 -0400] Reading: 42.9% (18/42)              [2026-06-04 20:14:23 -0400] Reading: 45.2% (19/42)              [2026-06-04 20:14:23 -0400] Reading: 47.6% (20/42)              [2026-06-04 20:14:23 -0400] Reading: 50.0% (21/42)              [2026-06-04 20:14:23 -0400] Reading: 52.4% (22/42)              [2026-06-04 20:14:23 -0400] Reading: 54.8% (23/42)              [2026-06-04 20:14:23 -0400] Reading: 57.1% (24/42)              [2026-06-04 20:14:23 -0400] Reading: 59.5% (25/42)              [2026-06-04 20:14:23 -0400] Reading: 61.9% (26/42)              [2026-06-04 20:14:23 -0400] Reading: 64.3% (27/42)              [2026-06-04 20:14:23 -0400] Reading: 66.7% (28/42)              [2026-06-04 20:14:23 -0400] Reading: 69.0% (29/42)              [2026-06-04 20:14:23 -0400] Reading: 71.4% (30/42)              [2026-06-04 20:14:23 -0400] Reading: 73.8% (31/42)              [2026-06-04 20:14:23 -0400] Reading: 76.2% (32/42)              [2026-06-04 20:14:23 -0400] Reading: 78.6% (33/42)              [2026-06-04 20:14:23 -0400] Reading: 81.0% (34/42)              [2026-06-04 20:14:23 -0400] Reading: 83.3% (35/42)              [2026-06-04 20:14:23 -0400] Reading: 85.7% (36/42)              [2026-06-04 20:14:23 -0400] Reading: 88.1% (37/42)              [2026-06-04 20:14:23 -0400] Reading: 90.5% (38/42)              [2026-06-04 20:14:23 -0400] Reading: 92.9% (39/42)              [2026-06-04 20:14:23 -0400] Reading: 95.2% (40/42)              [2026-06-04 20:14:23 -0400] Reading: 97.6% (41/42)              [2026-06-04 20:14:23 -0400] Reading: 100.0% (42/42)              [2026-06-04 20:14:23 -0400] Reading: 2.4% (1/42)     [2026-06-04 20:14:23 -0400] Reading: 4.8% (2/42)              [2026-06-04 20:14:23 -0400] Reading: 7.1% (3/42)              [2026-06-04 20:14:23 -0400] Reading: 9.5% (4/42)              [2026-06-04 20:14:23 -0400] Reading: 11.9% (5/42)              [2026-06-04 20:14:23 -0400] Reading: 14.3% (6/42)              [2026-06-04 20:14:23 -0400] Reading: 16.7% (7/42)              [2026-06-04 20:14:23 -0400] Reading: 19.0% (8/42)              [2026-06-04 20:14:23 -0400] Reading: 21.4% (9/42)              [2026-06-04 20:14:23 -0400] Reading: 23.8% (10/42)              [2026-06-04 20:14:23 -0400] Reading: 26.2% (11/42)              [2026-06-04 20:14:23 -0400] Reading: 28.6% (12/42)              [2026-06-04 20:14:23 -0400] Reading: 31.0% (13/42)              [2026-06-04 20:14:23 -0400] Reading: 33.3% (14/42)              [2026-06-04 20:14:23 -0400] Reading: 35.7% (15/42)              [2026-06-04 20:14:23 -0400] Reading: 38.1% (16/42)              [2026-06-04 20:14:23 -0400] Reading: 40.5% (17/42)              [2026-06-04 20:14:23 -0400] Reading: 42.9% (18/42)              [2026-06-04 20:14:23 -0400] Reading: 45.2% (19/42)              [2026-06-04 20:14:23 -0400] Reading: 47.6% (20/42)              [2026-06-04 20:14:23 -0400] Reading: 50.0% (21/42)              [2026-06-04 20:14:23 -0400] Reading: 52.4% (22/42)              [2026-06-04 20:14:23 -0400] Reading: 54.8% (23/42)              [2026-06-04 20:14:23 -0400] Reading: 57.1% (24/42)              [2026-06-04 20:14:23 -0400] Reading: 59.5% (25/42)              [2026-06-04 20:14:23 -0400] Reading: 61.9% (26/42)              [2026-06-04 20:14:23 -0400] Reading: 64.3% (27/42)              [2026-06-04 20:14:23 -0400] Reading: 66.7% (28/42)              [2026-06-04 20:14:23 -0400] Reading: 69.0% (29/42)              [2026-06-04 20:14:23 -0400] Reading: 71.4% (30/42)              [2026-06-04 20:14:23 -0400] Reading: 73.8% (31/42)              [2026-06-04 20:14:23 -0400] Reading: 76.2% (32/42)              [2026-06-04 20:14:23 -0400] Reading: 78.6% (33/42)              [2026-06-04 20:14:23 -0400] Reading: 81.0% (34/42)              [2026-06-04 20:14:23 -0400] Reading: 83.3% (35/42)              [2026-06-04 20:14:23 -0400] Reading: 85.7% (36/42)              [2026-06-04 20:14:23 -0400] Reading: 88.1% (37/42)              [2026-06-04 20:14:23 -0400] Reading: 90.5% (38/42)              [2026-06-04 20:14:23 -0400] Reading: 92.9% (39/42)              [2026-06-04 20:14:23 -0400] Reading: 95.2% (40/42)              [2026-06-04 20:14:23 -0400] Reading: 97.6% (41/42)              [2026-06-04 20:14:23 -0400] Reading: 100.0% (42/42)              [2026-06-04 20:14:23 -0400] Reading: 100.0% (42/42)              
+[2026-06-04 20:14:23 -0400] Merging: 100.0% (1/1)     
+[2026-06-04 20:14:23 -0400] Datasets: 2.4% (1/42)     [2026-06-04 20:14:23 -0400] Datasets: 4.8% (2/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 7.1% (3/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 9.5% (4/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 11.9% (5/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 14.3% (6/42)              [2026-06-04 20:14:23 -0400] Datasets: 16.7% (7/42)              [2026-06-04 20:14:23 -0400] Datasets: 19.0% (8/42)              [2026-06-04 20:14:23 -0400] Datasets: 21.4% (9/42)              [2026-06-04 20:14:23 -0400] Datasets: 23.8% (10/42)              [2026-06-04 20:14:23 -0400] Datasets: 26.2% (11/42)              [2026-06-04 20:14:23 -0400] Datasets: 28.6% (12/42)              [2026-06-04 20:14:23 -0400] Datasets: 31.0% (13/42)              [2026-06-04 20:14:23 -0400] Datasets: 33.3% (14/42)              [2026-06-04 20:14:23 -0400] Datasets: 35.7% (15/42)              [2026-06-04 20:14:23 -0400] Datasets: 38.1% (16/42)              [2026-06-04 20:14:23 -0400] Datasets: 40.5% (17/42)              [2026-06-04 20:14:23 -0400] Datasets: 42.9% (18/42)              [2026-06-04 20:14:23 -0400] Datasets: 45.2% (19/42)              [2026-06-04 20:14:23 -0400] Datasets: 47.6% (20/42)              [2026-06-04 20:14:23 -0400] Datasets: 50.0% (21/42)              [2026-06-04 20:14:23 -0400] Datasets: 52.4% (22/42)              [2026-06-04 20:14:23 -0400] Datasets: 54.8% (23/42)              [2026-06-04 20:14:23 -0400] Datasets: 57.1% (24/42)              [2026-06-04 20:14:23 -0400] Datasets: 59.5% (25/42)              [2026-06-04 20:14:23 -0400] Datasets: 61.9% (26/42)              [2026-06-04 20:14:23 -0400] Datasets: 64.3% (27/42)              [2026-06-04 20:14:23 -0400] Datasets: 66.7% (28/42)              [2026-06-04 20:14:23 -0400] Datasets: 69.0% (29/42)              [2026-06-04 20:14:23 -0400] Datasets: 71.4% (30/42)              [2026-06-04 20:14:23 -0400] Datasets: 73.8% (31/42)              [2026-06-04 20:14:23 -0400] Datasets: 76.2% (32/42)              [2026-06-04 20:14:23 -0400] Datasets: 78.6% (33/42)              [2026-06-04 20:14:23 -0400] Datasets: 81.0% (34/42)              [2026-06-04 20:14:23 -0400] Datasets: 83.3% (35/42)              [2026-06-04 20:14:23 -0400] Datasets: 85.7% (36/42)              [2026-06-04 20:14:23 -0400] Datasets: 88.1% (37/42)              [2026-06-04 20:14:23 -0400] Datasets: 90.5% (38/42)              [2026-06-04 20:14:23 -0400] Datasets: 92.9% (39/42)              [2026-06-04 20:14:23 -0400] Datasets: 95.2% (40/42)              [2026-06-04 20:14:23 -0400] Datasets: 97.6% (41/42)              [2026-06-04 20:14:23 -0400] Datasets: 100.0% (42/42)              
+[2026-06-04 20:14:23 -0400] Looking for outdated files in results
+[2026-06-04 20:14:23 -0400] Datasets: 2.4% (1/42)     [2026-06-04 20:14:23 -0400] Datasets: 4.8% (2/42) 4s left    [2026-06-04 20:14:23 -0400] Datasets: 7.1% (3/42) 4s left    [2026-06-04 20:14:23 -0400] Datasets: 9.5% (4/42) 3s left    [2026-06-04 20:14:23 -0400] Datasets: 11.9% (5/42) 3s left    [2026-06-04 20:14:23 -0400] Datasets: 14.3% (6/42) 2s left    [2026-06-04 20:14:23 -0400] Datasets: 16.7% (7/42) 2s left    [2026-06-04 20:14:23 -0400] Datasets: 19.0% (8/42) 2s left    [2026-06-04 20:14:23 -0400] Datasets: 21.4% (9/42) 2s left    [2026-06-04 20:14:23 -0400] Datasets: 23.8% (10/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 26.2% (11/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 28.6% (12/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 31.0% (13/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 33.3% (14/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 35.7% (15/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 38.1% (16/42) 1s left    [2026-06-04 20:14:23 -0400] Datasets: 40.5% (17/42)              [2026-06-04 20:14:23 -0400] Datasets: 42.9% (18/42)              [2026-06-04 20:14:23 -0400] Datasets: 45.2% (19/42)              [2026-06-04 20:14:23 -0400] Datasets: 47.6% (20/42)              [2026-06-04 20:14:23 -0400] Datasets: 50.0% (21/42)              [2026-06-04 20:14:23 -0400] Datasets: 52.4% (22/42)              [2026-06-04 20:14:23 -0400] Datasets: 54.8% (23/42)              [2026-06-04 20:14:23 -0400] Datasets: 57.1% (24/42)              [2026-06-04 20:14:23 -0400] Datasets: 59.5% (25/42)              [2026-06-04 20:14:23 -0400] Datasets: 61.9% (26/42)              [2026-06-04 20:14:23 -0400] Datasets: 64.3% (27/42)              [2026-06-04 20:14:23 -0400] Datasets: 66.7% (28/42)              [2026-06-04 20:14:23 -0400] Datasets: 69.0% (29/42)              [2026-06-04 20:14:23 -0400] Datasets: 71.4% (30/42)              [2026-06-04 20:14:23 -0400] Datasets: 73.8% (31/42)              [2026-06-04 20:14:23 -0400] Datasets: 76.2% (32/42)              [2026-06-04 20:14:23 -0400] Datasets: 78.6% (33/42)              [2026-06-04 20:14:23 -0400] Datasets: 81.0% (34/42)              [2026-06-04 20:14:23 -0400] Datasets: 83.3% (35/42)              [2026-06-04 20:14:23 -0400] Datasets: 85.7% (36/42)              [2026-06-04 20:14:23 -0400] Datasets: 88.1% (37/42)              [2026-06-04 20:14:23 -0400] Datasets: 90.5% (38/42)              [2026-06-04 20:14:23 -0400] Datasets: 92.9% (39/42)              [2026-06-04 20:14:23 -0400] Datasets: 95.2% (40/42)              [2026-06-04 20:14:23 -0400] Datasets: 97.6% (41/42)              [2026-06-04 20:14:23 -0400] Datasets: 100.0% (42/42)              
+[2026-06-04 20:14:23 -0400] Looking for unzipped genes or proteins
+[2026-06-04 20:14:23 -0400] Datasets: 2.4% (1/42)     [2026-06-04 20:14:23 -0400] Datasets: 4.8% (2/42)              [2026-06-04 20:14:23 -0400] Datasets: 7.1% (3/42)              [2026-06-04 20:14:23 -0400] Datasets: 9.5% (4/42)              [2026-06-04 20:14:23 -0400] Datasets: 11.9% (5/42)              [2026-06-04 20:14:23 -0400] Datasets: 14.3% (6/42)              [2026-06-04 20:14:23 -0400] Datasets: 16.7% (7/42)              [2026-06-04 20:14:23 -0400] Datasets: 19.0% (8/42)              [2026-06-04 20:14:23 -0400] Datasets: 21.4% (9/42)              [2026-06-04 20:14:23 -0400] Datasets: 23.8% (10/42)              [2026-06-04 20:14:23 -0400] Datasets: 26.2% (11/42)              [2026-06-04 20:14:23 -0400] Datasets: 28.6% (12/42)              [2026-06-04 20:14:23 -0400] Datasets: 31.0% (13/42)              [2026-06-04 20:14:23 -0400] Datasets: 33.3% (14/42)              [2026-06-04 20:14:23 -0400] Datasets: 35.7% (15/42)              [2026-06-04 20:14:23 -0400] Datasets: 38.1% (16/42)              [2026-06-04 20:14:23 -0400] Datasets: 40.5% (17/42)              [2026-06-04 20:14:23 -0400] Datasets: 42.9% (18/42)              [2026-06-04 20:14:23 -0400] Datasets: 45.2% (19/42)              [2026-06-04 20:14:23 -0400] Datasets: 47.6% (20/42)              [2026-06-04 20:14:23 -0400] Datasets: 50.0% (21/42)              [2026-06-04 20:14:23 -0400] Datasets: 52.4% (22/42)              [2026-06-04 20:14:23 -0400] Datasets: 54.8% (23/42)              [2026-06-04 20:14:23 -0400] Datasets: 57.1% (24/42)              [2026-06-04 20:14:23 -0400] Datasets: 59.5% (25/42)              [2026-06-04 20:14:23 -0400] Datasets: 61.9% (26/42)              [2026-06-04 20:14:23 -0400] Datasets: 64.3% (27/42)              [2026-06-04 20:14:23 -0400] Datasets: 66.7% (28/42)              [2026-06-04 20:14:23 -0400] Datasets: 69.0% (29/42)              [2026-06-04 20:14:23 -0400] Datasets: 71.4% (30/42)              [2026-06-04 20:14:23 -0400] Datasets: 73.8% (31/42)              [2026-06-04 20:14:23 -0400] Datasets: 76.2% (32/42)              [2026-06-04 20:14:23 -0400] Datasets: 78.6% (33/42)              [2026-06-04 20:14:23 -0400] Datasets: 81.0% (34/42)              [2026-06-04 20:14:23 -0400] Datasets: 83.3% (35/42)              [2026-06-04 20:14:23 -0400] Datasets: 85.7% (36/42)              [2026-06-04 20:14:23 -0400] Datasets: 88.1% (37/42)              [2026-06-04 20:14:23 -0400] Datasets: 90.5% (38/42)              [2026-06-04 20:14:23 -0400] Datasets: 92.9% (39/42)              [2026-06-04 20:14:23 -0400] Datasets: 95.2% (40/42)              [2026-06-04 20:14:23 -0400] Datasets: 97.6% (41/42)              [2026-06-04 20:14:23 -0400] Datasets: 100.0% (42/42)              
+[2026-06-04 20:14:23 -0400] Looking for outdated essential genes
+[2026-06-04 20:14:23 -0400] Looking for unarchived MyTaxa Scan runs
+[2026-06-04 20:14:23 -0400] Looking for legacy .start files lingering
+[2026-06-04 20:14:23 -0400] Done
+# Index taxonomy
+# Index metadata
+
+######[ haai_distances ]######
+# Date: 2026-06-04 20:14:24 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+#------------
+[2026-06-04 20:14:25 -0400] Cleaning Databases
+[2026-06-04 20:14:25 -0400] Dataset: 2.4% (1/42)     [2026-06-04 20:14:25 -0400] Dataset: 4.8% (2/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 7.1% (3/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 9.5% (4/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 11.9% (5/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 14.3% (6/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 16.7% (7/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 19.0% (8/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 21.4% (9/42) 1s left    [2026-06-04 20:14:25 -0400] Dataset: 23.8% (10/42)              [2026-06-04 20:14:25 -0400] Dataset: 26.2% (11/42)              [2026-06-04 20:14:25 -0400] Dataset: 28.6% (12/42)              [2026-06-04 20:14:25 -0400] Dataset: 31.0% (13/42)              [2026-06-04 20:14:25 -0400] Dataset: 33.3% (14/42)              [2026-06-04 20:14:25 -0400] Dataset: 35.7% (15/42)              [2026-06-04 20:14:25 -0400] Dataset: 38.1% (16/42)              [2026-06-04 20:14:25 -0400] Dataset: 40.5% (17/42)              [2026-06-04 20:14:25 -0400] Dataset: 42.9% (18/42)              [2026-06-04 20:14:25 -0400] Dataset: 45.2% (19/42)              [2026-06-04 20:14:25 -0400] Dataset: 47.6% (20/42)              [2026-06-04 20:14:25 -0400] Dataset: 50.0% (21/42)              [2026-06-04 20:14:25 -0400] Dataset: 52.4% (22/42)              [2026-06-04 20:14:25 -0400] Dataset: 54.8% (23/42)              [2026-06-04 20:14:25 -0400] Dataset: 57.1% (24/42)              [2026-06-04 20:14:25 -0400] Dataset: 59.5% (25/42)              [2026-06-04 20:14:25 -0400] Dataset: 61.9% (26/42)              [2026-06-04 20:14:25 -0400] Dataset: 64.3% (27/42)              [2026-06-04 20:14:25 -0400] Dataset: 66.7% (28/42)              [2026-06-04 20:14:25 -0400] Dataset: 69.0% (29/42)              [2026-06-04 20:14:25 -0400] Dataset: 71.4% (30/42)              [2026-06-04 20:14:25 -0400] Dataset: 73.8% (31/42)              [2026-06-04 20:14:25 -0400] Dataset: 76.2% (32/42)              [2026-06-04 20:14:25 -0400] Dataset: 78.6% (33/42)              [2026-06-04 20:14:25 -0400] Dataset: 81.0% (34/42)              [2026-06-04 20:14:25 -0400] Dataset: 83.3% (35/42)              [2026-06-04 20:14:25 -0400] Dataset: 85.7% (36/42)              [2026-06-04 20:14:25 -0400] Dataset: 88.1% (37/42)              [2026-06-04 20:14:25 -0400] Dataset: 90.5% (38/42)              [2026-06-04 20:14:25 -0400] Dataset: 92.9% (39/42)              [2026-06-04 20:14:25 -0400] Dataset: 95.2% (40/42)              [2026-06-04 20:14:25 -0400] Dataset: 97.6% (41/42)              [2026-06-04 20:14:25 -0400] Dataset: 100.0% (42/42)              [2026-06-04 20:14:25 -0400] Dataset: 100.0% (42/42)     
+
+R version 3.6.3 (2020-02-29) -- "Holding the Windsock"
+Copyright (C) 2020 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> aai <- NULL; saveRDS(aai, file = "miga-project.rds")
+> 
+
+######[ aai_distances ]######
+# Date: 2026-06-04 20:14:27 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+#------------
+
+R version 3.6.3 (2020-02-29) -- "Holding the Windsock"
+Copyright (C) 2020 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> file <- gzfile("miga-project.txt.gz")
+> aai <- read.table(file, sep = "\t", header = TRUE, as.is = TRUE)
+> saveRDS(aai, file = "miga-project.rds")
+> if(sum(aai[, "a"] != aai[, "b"]) > 0) {
++   h <- hist(aai[aai[, "a"] != aai[, "b"], "value"], breaks = 100, plot = FALSE)
++   len <- length(h[["breaks"]])
++   write.table(
++     cbind(h[["breaks"]][-len], h[["breaks"]][-1], h[["counts"]]),
++     file = "miga-project.hist", quote = FALSE, sep = "\t",
++     col.names = FALSE, row.names = FALSE
++   )
++ }
+> 
+
+######[ ani_distances ]######
+# Date: 2026-06-04 20:14:30 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+#------------
+
+R version 3.6.3 (2020-02-29) -- "Holding the Windsock"
+Copyright (C) 2020 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit)
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> file <- gzfile("miga-project.txt.gz")
+> ani <- read.table(file, sep = "\t", header = TRUE, as.is = TRUE)
+> saveRDS(ani, file = "miga-project.rds")
+> if(sum(ani[, "a"] != ani[, "b"]) > 0) {
++   h <- hist(ani[ani[, "a"] != ani[, "b"], "value"], breaks = 100, plot = FALSE)
++   len <- length(h[["breaks"]])
++   write.table(
++     cbind(h[["breaks"]][-len], h[["breaks"]][-1], h[["counts"]]),
++     file = "miga-project.hist", quote = FALSE, sep = "\t",
++     col.names = FALSE, row.names = FALSE
++   )
++ }
+> 
+
+######[ clade_finding ]######
+# Date: 2026-06-04 20:14:33 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+#------------
+CMD: ogs.mcl.rb -o miga-project.ani95-clades.tmp --abc /tmp/d20260604-20745-3l7n5l/ani95.abc -t 1
+Reusing existing abc file '/tmp/d20260604-20745-3l7n5l/ani95.abc'.
+Markov-Clustering
+[mclIO] writing </tmp/d20260604-20746-11jmove/rbms.mci>
+.....................
+[mclIO] wrote native binary 42x42 matrix with 56 entries to stream </tmp/d20260604-20746-11jmove/rbms.mci>
+[mclIO] wrote 42 tab entries to stream </tmp/d20260604-20746-11jmove/genes.tab>
+[mcxload] tab has 42 entries
+Loading gene table from '/tmp/d20260604-20746-11jmove/genes.tab'.
+ Got 42 genes in 1 genomes.
+Loading clusters from '/tmp/d20260604-20746-11jmove/ogs.mcl'.
+ Got 36 clusters.
+Saving matrix into 'miga-project.ani95-clades.tmp'.
+Done.
+CMD: Rscript /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0/utils/find-medoid.R ../../09.distances/03.ani/miga-project.rds miga-project.gsp-medoids miga-project.gsp-clades
+Finding Medoids
+CMD: Rscript /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0/utils/subclades.R /home/ubuntu/miga-data/miga_project_06_04/data/09.distances/02.aai/miga-project.txt.gz miga-project 1 miga-project.gsp-medoids cluster
+[ Thu Jun  4 20:14:35 2026 ] ==> Out base: miga-project <== 
+[ Thu Jun  4 20:14:35 2026 ] Filter selection 
+[ Thu Jun  4 20:14:35 2026 ] Distances 
+[ Thu Jun  4 20:14:35 2026 ] Silhouette 
+[ Thu Jun  4 20:14:35 2026 ] - Make cluster 
+[ Thu Jun  4 20:14:35 2026 ] - Launch parallel jobs 
+[ Thu Jun  4 20:14:35 2026 ] - Stop cluster 
+[ Thu Jun  4 20:14:35 2026 ] - Calculate custom criteria 
+[ Thu Jun  4 20:14:35 2026 ] Classify => k : 13 | n : 36 
+[ Thu Jun  4 20:14:35 2026 ] Tree 
+[ Thu Jun  4 20:14:35 2026 ] - Write 
+[ Thu Jun  4 20:14:35 2026 ] Graphic report 
+[ Thu Jun  4 20:14:35 2026 ] Text report 
+[ Thu Jun  4 20:14:35 2026 ] Cluster ready 
+[ Thu Jun  4 20:14:35 2026 ] Recursive search 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 1 with medoid: GCF_029906405_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 2 with medoid: GCF_007035805_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 3 with medoid: GCF_004792415_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 4 with medoid: GCF_000093065_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 5 with medoid: GCF_014467235_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 6 with medoid: GCF_010131535_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 7 with medoid: GCF_002073255_2 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 8 with medoid: GCF_002291445_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 9 with medoid: GCF_002075085_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 10 with medoid: GCF_022592395_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 11 with medoid: GCF_004346745_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 12 with medoid: GCF_900638655_1 
+[ Thu Jun  4 20:14:35 2026 ] Analyzing subclade 13 with medoid: GCF_019243775_1 
+CMD: ruby /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0/utils/subclades-compile.rb . miga-project.class

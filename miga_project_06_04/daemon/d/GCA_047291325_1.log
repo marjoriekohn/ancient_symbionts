@@ -1,0 +1,178 @@
+
+######[ cds ]######
+# Date: 2026-06-04 20:11:15 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+Selected codon table: 11
+
+######[ essential_genes ]######
+# Date: 2026-06-04 20:11:28 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+Temporal directory: /tmp/d20260604-13917-9wt2w6.
+Searching models.
+Parsing results.
+Extracting sequences.
+Done.
+Starting from proteins
+
+FastAAI is formatting your files to be saved to your database.
+../../../06.cds/GCA_047291325_1.faa.gz
+
+
+Formatting data to add to database at 04/06/2026 20:11:43
+
+Adding data to final database.
+
+Database build complete!
+
+######[ ssu ]######
+# Date: 2026-06-04 20:11:46 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+index file ../../../05.assembly/GCA_047291325_1.LargeContigs.fna.fai not found, generating...
+Reading list.
+Filtering FastA.
+
+######[ mytaxa_scan ]######
+# Date: 2026-06-04 20:11:50 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+
+######[ distances ]######
+# Date: 2026-06-04 20:11:52 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+Completeness: 64.9 %
+Contamination: 2.7 %
+Quality: 51.400000000000006
+Options: {:thr=>1, :haai_p=>"fastaai", :aai_p=>"diamond", :ani_p=>"fastani", :distances_checkpoint=>10, :aai_save_rbm=>false}
+Launching analysis
+Launching analysis for reference dataset
+Initializing databases (for_ref = true)
+[2026-06-04 20:11:54 -0400] AAI: GCA_047291325_1 vs 30 targets
+[2026-06-04 20:11:54 -0400] hAAI: GCA_047291325_1 vs 30 targets
+CMD: FastAAI merge_db --threads 1   --donor_file "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.2.tmp" --recipient "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp"
+
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCA_047291325_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000093065_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000196155_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000224675_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000240185_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000517425_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_000931575_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_001742185_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_002073255_2.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_002075085_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_002291445_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_002393505_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_002812485_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_003516165_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_004346745_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_004792415_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_005217455_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_007035805_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_009800925_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_010131535_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_014467235_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_016865525_2.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_017348915_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_018449575_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_019243775_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_021276285_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_045399525_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_047324165_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_047324255_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+Donor database: /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCF_900638655_1.faix will be added to recipient database: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+
+Formatting data to add to database. Started at 04/06/2026 20:11:55
+
+Adding data to final database. Started at 04/06/2026 20:12:20
+
+Databases merged!
+CMD: FastAAI db_query --query "/home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCA_047291325_1.faix" --target "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp"   --output "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.3.tmp" --threads 1   --do_stdev
+
+Querying /home/ubuntu/miga-data/miga_project_06_04/data/07.annotation/01.function/01.essential/GCA_047291325_1.faix against /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.1.tmp
+
+Loading query data at 04/06/2026 20:12:22 ...
+
+Loading target data at 04/06/2026 20:12:22 ...
+
+FastAAI will search 1 query genomes against 30 target genomes.
+
+Beginning AAI calculation at 04/06/2026 20:12:22AAI calculation complete! Results at: /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.3.tmp/results
+
+Results: 30 | Inferences: 30
+[2026-06-04 20:12:22 -0400] ANI: GCA_047291325_1 vs 1 targets
+CMD: fastANI -q "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.largecontigs.fa" --rl "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.4.tmp" -t 1 -o "/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.5.tmp"
+>>>>>>>>>>>>>>>>>>
+Reference = [/home/ubuntu/miga-data/miga_project_06_04/data/05.assembly/GCA_047291325_1.LargeContigs.fna]
+Query = [/tmp/d20260604-14817-18t9lfc/GCA_047291325_1.largecontigs.fa]
+Kmer size = 16
+Fragment length = 3000
+Threads = 1
+ANI output file = /tmp/d20260604-14817-18t9lfc/GCA_047291325_1.5.tmp
+>>>>>>>>>>>>>>>>>>
+INFO [thread 0], skch::main, Count of threads executing parallel_for : 1
+INFO [thread 0], skch::Sketch::build, window size for minimizer sampling  = 24
+INFO [thread 0], skch::Sketch::build, minimizers picked from reference = 206798
+INFO [thread 0], skch::Sketch::index, unique minimizers = 203822
+INFO [thread 0], skch::Sketch::computeFreqHist, Frequency histogram of minimizers = (1, 201495) ... (22, 1)
+INFO [thread 0], skch::Sketch::computeFreqHist, consider all minimizers during lookup.
+INFO [thread 0], skch::main, Time spent sketching the reference : 0.218341 sec
+INFO [thread 0], skch::main, Time spent mapping fragments in query #1 : 0.618905 sec
+INFO [thread 0], skch::main, Time spent post mapping : 0.00108146 sec
+INFO [thread 0], skch::main, ready to exit the loop
+INFO, skch::main, parallel_for execution finished
+Checkpoint (metric = haai)
+Checkpoint (metric = aai)
+Checkpoint (metric = ani)
+
+######[ stats ]######
+# Date: 2026-06-04 20:12:25 -0400
+# Host: 3b763f7d5503 [1]
+# MiGA: /var/lib/gems/2.7.0/gems/miga-base-1.2.3.0
+# Project: /home/ubuntu/miga-data/miga_project_06_04
+# Dataset: GCA_047291325_1
+#------------
+# raw_reads
+# trimmed_fasta
+# assembly
+Contigs: 67
+N50: 106152 bp
+Total length: 2583717 bp
+Longest sequence: 289308 bp
+G+C content: 37.08277648055108 %
+X content: 0.013391559524514488 %
+G-C skew: -2.6898678027875595 %
+A-T skew: 1.2998868727481434 %
+# cds
+Predicted proteins: 3046
+Average length: 215.25246224556795 aa
+Coding density: 76.12973866719923 %
+Codon table: 11
+# essential_genes
+Completeness: 64.9 %
+Contamination: 2.7 %
+Quality: 51.400000000000006
+# ssu
+Ssu: 1
+Complete ssu: 0
+Max length: 510
+# distances
+# taxonomy
